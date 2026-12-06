@@ -1,0 +1,1495 @@
+{
+  "source": "Hugging Face Hub (openfoodfacts/product-database)",
+  "timestamp": "2026-10-15",
+  "total_records": 100,
+  "products": [
+    {
+      "code": "0000101209159",
+      "name": "Véritable pâte à tartiner noisettes chocolat noir",
+      "brands": "Bovetti",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000011",
+      "name": "Chamomile Herbal Tea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000042",
+      "name": "Lagg's, herbal tea, peppermint",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "Plant-based foods and beverages, Beverages, Hot beverages, Plant-based beverages, Teas, Tea bags",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000059",
+      "name": "Linden Flowers Tea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Beverages and beverages preparations, Plant-based foods and beverages, Beverages, Hot beverages, Plant-based beverages, Teas, Null, en:tea-bags",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000073",
+      "name": "Herbal Tea, Hibiscus",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000196",
+      "name": "Apple & Cinnamon Tea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000105000219",
+      "name": "Green Tea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000318",
+      "name": "Shave Grass Herbal Tea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000356",
+      "name": "Lagg's, herbal tea, chamomile * mint",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Plant-based foods and beverages, Beverages, Hot beverages, Plant-based beverages, Teas, Tea bags",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000363",
+      "name": "Artichoke Herbal Tea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105000417",
+      "name": "Lagg's, dieter's herbal tea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "Plant-based foods and beverages, Beverages, Hot beverages, Plant-based beverages, Teas, Tea bags",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105200923",
+      "name": "Lagg's, kidneytea, herbal tea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Plant-based foods and beverages, Beverages, Hot beverages, Plant-based beverages, Teas, Tea bags",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000105200961",
+      "name": "Bronchtea",
+      "brands": "Lagg's",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000111048403",
+      "name": "100% Pure Canola Oil",
+      "brands": "Canola Harvest",
+      "is_indian_origin": false,
+      "nova_group": 2,
+      "categories": "Plant-based foods and beverages, Plant-based foods, Fats, Vegetable fats, Vegetable oils",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000111301201",
+      "name": "Canola Harvest® Original Vegetable Oil Spread Tub",
+      "brands": "Canola Harvest",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Dairy",
+      "additives_tags": [
+        "en:e202",
+        "en:e322",
+        "en:e322i",
+        "en:e330",
+        "en:e471"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000111301263",
+      "name": "Canola harvest, buttery spread, with flaxseed oil",
+      "brands": "Canola Harvest",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Fats",
+      "additives_tags": [
+        "en:e202",
+        "en:e322",
+        "en:e322i",
+        "en:e330",
+        "en:e385",
+        "en:e471"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000127534587",
+      "name": "Lithuanian Rye Bread",
+      "brands": "Today's Temptations",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000130008136",
+      "name": "Escalope de dinde",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Viandes et dérivés, Viandes, Volailles, Dinde et dérivés, Dindes, Escalopes de dinde",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000140323687",
+      "name": "Madeleine Framboise",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Snacks, Snacks sucrés, Biscuits et gâteaux, Gâteaux, Madeleines",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000141013129",
+      "name": "Croissants margarine",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Snacks,Snacks sucrés,en:Sweet pastries and pies,Viennoiseries,Croissants",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000159479269",
+      "name": "Magic Stars Chocolates",
+      "brands": "Milkyway",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000159487776",
+      "name": "Magic Stars Chocolates",
+      "brands": "Milkyway",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000168175589",
+      "name": "Mcvitie's, digestives cheesecake, lemon",
+      "brands": "Mcvitie's",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Biscuits and cakes, Biscuits",
+      "additives_tags": [
+        "en:e160a",
+        "en:e160ai",
+        "en:e500",
+        "en:e500ii",
+        "en:e503",
+        "en:e503ii"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000168178238",
+      "name": "Mcvitie's, mini gingerbread men, milk chocolate",
+      "brands": "Mcvitie's",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Biscuits and cakes, Biscuits",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i",
+        "en:e450",
+        "en:e450i",
+        "en:e500",
+        "en:e500ii"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000171812457",
+      "name": "Glaces vegetales des alpes",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000197571406",
+      "name": "Puppodums",
+      "brands": "Sharwood's",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "null",
+      "additives_tags": [
+        "en:e529"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000204286484",
+      "name": "Mehrkomponeneten Protein 90 C6 Haselnuß",
+      "brands": "allfitnessfactory.de",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Nahrungsergänzungsmittel, Nahrungsergänzungen für Bodybuilder, Proteinpulver",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000208066259",
+      "name": "Black Tea",
+      "brands": "Tetley,  American Power Products  Inc.",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000209024937",
+      "name": "The simpsons donuts",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Snacks, Snacks sucrés, Biscuits et gâteaux, Gâteaux, Donuts",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000228000080",
+      "name": "Terrine de campagne",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Viandes et dérivés, Viandes, Charcuteries, Terrines, Terrines de campagne",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000234022960",
+      "name": "Croissants pur beurre",
+      "brands": "La Fournée Campanière",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Snacks, Snacks sucrés, Viennoiseries, Croissants, Croissants au beurre",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000236555909",
+      "name": "Bakers Best, White Bread",
+      "brands": "Wise Woodworks",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Plant-based foods and beverages, Plant-based foods, Cereals and potatoes, Breads",
+      "additives_tags": [
+        "en:e280",
+        "en:e281",
+        "en:e322",
+        "en:e322i",
+        "en:e338",
+        "en:e435",
+        "en:e472e",
+        "en:e924a"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000236598784",
+      "name": "Bakers Best, Rye Bread",
+      "brands": "Wise Woodworks",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Plant-based foods and beverages, Plant-based foods, Cereals and potatoes, Breads",
+      "additives_tags": [
+        "en:e260",
+        "en:e270"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000241013128",
+      "name": "Eclairs",
+      "brands": "Intermarché",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Snacks, Snacks sucrés, Biscuits et gâteaux, Pâtisseries, Éclairs, Éclairs au chocolat",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000247016406",
+      "name": "Beignets gourmands parfum choco-noisettes",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Snacks, Snacks sucrés, Biscuits et gâteaux, Gâteaux, Donuts, Beignets fourrés au chocolat",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000250632969",
+      "name": "Mehrkomponeneten Protein 90 C6 Banane",
+      "brands": "allfitnessfactory.de",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Nahrungsergänzungsmittel, Nahrungsergänzungen für Bodybuilder, Proteinpulver",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000260440264",
+      "name": "Confit d'Oignons ou de figues",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Aliments et boissons à base de végétaux, Aliments d'origine végétale, Condiments, Aliments à base de fruits et de légumes, Produits à tartiner, Plantes condimentaires, Pâtes à tartiner végétales, Produits à tartiner salés, Légumes et dérivés, Oignons et dérivés, Confits d'oignons, en:groceries",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000281621505",
+      "name": "Warner Hudson, Whisky Chocolates",
+      "brands": "Goode's Bakery & Co.  Inc.",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "",
+      "additives_tags": [
+        "en:e322"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000281756504",
+      "name": "Piasten, Chocolate Assortment",
+      "brands": "Goode's Bakery & Co.  Inc.",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [
+        "en:e1103",
+        "en:e322",
+        "en:e330"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000309444901",
+      "name": "Mt. olive, sweet 'n' hot salad peppers",
+      "brands": "Mt. Olive",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Salted snacks",
+      "additives_tags": [
+        "en:e102",
+        "en:e211",
+        "en:e222",
+        "en:e433"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Polysorbate 80 (P80)",
+          "risk": "High",
+          "impact": "Bacterial translocation"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000309512075",
+      "name": "Big Papa's, Southern Sauce",
+      "brands": "Walton's Flies",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "Condiments, Sauces, Groceries",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000310413620",
+      "name": "Lomo de bellota  ibérico 50% raza ibérica",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000360053005",
+      "name": "Cool mint flavor dental gum, cool mint",
+      "brands": "Eco-Dent",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Confectioneries",
+      "additives_tags": [
+        "en:e341",
+        "en:e341ii",
+        "en:e414",
+        "en:e420",
+        "en:e422",
+        "en:e500",
+        "en:e500ii",
+        "en:e903",
+        "en:e965",
+        "en:e965ii",
+        "en:e967"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000360054002",
+      "name": "Dental gum",
+      "brands": "Lotus Brands  Inc.",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i",
+        "en:e341",
+        "en:e341ii",
+        "en:e420",
+        "en:e422",
+        "en:e500",
+        "en:e500ii",
+        "en:e903",
+        "en:e965",
+        "en:e965ii",
+        "en:e967"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000417011002",
+      "name": "Knusperflakes Mit Knusprigen Cornflakes",
+      "brands": "Ritter Sport,  Alfred Ritter Gmbh & Co",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000417012009",
+      "name": "Rum Trauben Nuss, Milk Chocolate Wih Rum Raisins & Nuts",
+      "brands": "Ritter Sport",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000417296003",
+      "name": "Milk Chocolate With Caramelized Almonds",
+      "brands": "Ritter Sport,  Alfred Ritter Gmbh & Co. Kg",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000433070274",
+      "name": "Funsch, High Quality Marzipan",
+      "brands": "Petpro Products  Inc.",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Confectioneries",
+      "additives_tags": [
+        "en:e120",
+        "en:e133",
+        "en:e420"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000433821494",
+      "name": "Oatmeal Raisin Cookies",
+      "brands": "Bart & Judy's",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000433821500",
+      "name": "The Best Peanut Butter Cookies",
+      "brands": "Bart & Judy's",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000433906023",
+      "name": "Best Sweet-Potato Cookies",
+      "brands": "Petpro Products  Inc.",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "Snacks, Sweet snacks, Biscuits and cakes, Biscuits",
+      "additives_tags": [
+        "en:e500",
+        "en:e500ii"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000433906030",
+      "name": "Best Ginger Snap Cookies",
+      "brands": "Petpro Products  Inc.",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "null",
+      "additives_tags": [
+        "en:e500",
+        "en:e500ii"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000450193000",
+      "name": "Lactaid, ice cream, vanilla",
+      "brands": "Lactaid",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Desserts, Frozen foods, Frozen desserts",
+      "additives_tags": [
+        "en:e410",
+        "en:e412"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Guar Gum",
+          "risk": "Low",
+          "impact": "Prebiotic soluble fiber"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000450193031",
+      "name": "Lactaid, ice cream, butter pecan",
+      "brands": "Lactaid",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Desserts, Frozen foods, Frozen desserts",
+      "additives_tags": [
+        "en:e410",
+        "en:e412"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Guar Gum",
+          "risk": "Low",
+          "impact": "Prebiotic soluble fiber"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000460938714",
+      "name": "100% Soja Protein Haselnuss",
+      "brands": "allfitnessfactory.de",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Nahrungsergänzungsmittel, Nahrungsergänzungen für Bodybuilder, Proteinpulver",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000470322800",
+      "name": "Whey Protein aus Molke Vanilla",
+      "brands": "allfitnessfactory.de",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Nahrungsergänzungsmittel, Nahrungsergänzungen für Bodybuilder, Proteinpulver",
+      "additives_tags": [
+        "en:e950",
+        "en:e955"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Acesulfame-K",
+          "risk": "Moderate",
+          "impact": "Metabolic and taxonomic disruption"
+        },
+        {
+          "name": "Sucralose",
+          "risk": "Moderate",
+          "impact": "Taxa suppression (Bifidobacterium)"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000501050603",
+      "name": "Whey Protein aus Molke 1000 Gramm Vanilla",
+      "brands": "allfitnessfactory.de",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Nahrungsergänzungsmittel, Nahrungsergänzungen für Bodybuilder, Proteinpulver",
+      "additives_tags": [
+        "en:e950",
+        "en:e955"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Acesulfame-K",
+          "risk": "Moderate",
+          "impact": "Metabolic and taxonomic disruption"
+        },
+        {
+          "name": "Sucralose",
+          "risk": "Moderate",
+          "impact": "Taxa suppression (Bifidobacterium)"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000522061596",
+      "name": "Salted Sticks & Salted Pretzels",
+      "brands": "Chio",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e524",
+        "en:e570"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000526938306",
+      "name": "Whey Protein aus Molke 500 Gramm Vanilla",
+      "brands": "allfitnessfactory.de",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Nahrungsergänzungsmittel, Nahrungsergänzungen für Bodybuilder, Proteinpulver",
+      "additives_tags": [
+        "en:e950",
+        "en:e955"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Acesulfame-K",
+          "risk": "Moderate",
+          "impact": "Metabolic and taxonomic disruption"
+        },
+        {
+          "name": "Sucralose",
+          "risk": "Moderate",
+          "impact": "Taxa suppression (Bifidobacterium)"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000539003206",
+      "name": "Lindt williams, liquor chocolate with williams pear",
+      "brands": "Lindt,  Polo Leathergoods",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i",
+        "en:e414"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000554004509",
+      "name": "Pain de mie sans gluten",
+      "brands": "Genius",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "",
+      "additives_tags": [
+        "en:e422",
+        "en:e464"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000557910210",
+      "name": "Flocon d'avoine - complète",
+      "brands": "Terres et Céréales Bio",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Aliments et boissons à base de végétaux, Aliments d'origine végétale, Petit-déjeuners, Céréales et pommes de terre, Céréales et dérivés, Céréales pour petit-déjeuner, Flocons, Flocons de céréales, Flocons laminés, en:oat-flakes",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000604007221",
+      "name": "Pain Constance aux céréales",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000605013450",
+      "name": "Le lin",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000606009841",
+      "name": "Beignets framboises",
+      "brands": "Intermarché",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Snacks, Snacks sucrés, Beignets sucrés",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000609124107",
+      "name": "Solid Milk Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609133703",
+      "name": "Madelaine Chocolate Company, Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609231508",
+      "name": "Milk Chocolate Rose",
+      "brands": "The Madelaine Chocolate Company",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609340767",
+      "name": "Solid Dark Chocolate",
+      "brands": "The Madelaine Chocolate Company",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609346752",
+      "name": "White Chocolate",
+      "brands": "Madelaine Chocolate Novelties  Inc",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000609406104",
+      "name": "The Madelaine Chocolate Company, Solid Milk Chocolate Cigars",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000609407101",
+      "name": "Madelaine Chocolate, It's A Girl! Solid Milk Chocolate Cigars, Milk Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609900114",
+      "name": "The Madelaine Chocolate Company, All Natural Dark Chocolate Gift Stick",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000609941001",
+      "name": "The Madelaine Chocolate Company, Solid Milk Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000609941049",
+      "name": "The Madelaine Chocolate Company, Solid Dark Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609941759",
+      "name": "Solid Milk Chocolate",
+      "brands": "The Madelaine Chocolate Company",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000609941766",
+      "name": "The Madelaine Chocolate Company, Solid Milk Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609962037",
+      "name": "Solid Milk Chocolate",
+      "brands": "The Madelaine Chocolate Company",
+      "is_indian_origin": false,
+      "nova_group": 3,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000609962044",
+      "name": "The Madelaine Chocolate Company, Solid Dark Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609962082",
+      "name": "Solid Dark Chocolate",
+      "brands": "The Madelaine Chocolate Company",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609965007",
+      "name": "Milk Chocolate Malt Balls",
+      "brands": "The Madelaine Chocolate Company",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e500",
+        "en:e500ii"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609983001",
+      "name": "The Madelaine Chocolate Company, Solid Milk Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Confectioneries",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609983032",
+      "name": "The Madelaine Chocolate Company, Solid Dark Chocolate",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609989010",
+      "name": "The Madelaine Chocolate Company, Solid Milk Chocolate Bunnies",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000609989027",
+      "name": "The Madelaine Chocolate Company, Solid Milk Chocolate Chicks",
+      "brands": "Madelaine Chocolate Novelties",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000628006569",
+      "name": "L'Envoûtante (Pain)",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "",
+      "additives_tags": [
+        "en:e300",
+        "en:e472e"
+      ],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000630135899",
+      "name": "Spray candy all kidz blend bonus",
+      "brands": "Innovative Candy Concepts",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "",
+      "additives_tags": [
+        "en:e202",
+        "en:e211",
+        "en:e270",
+        "en:e296",
+        "en:e330",
+        "en:e955",
+        "en:e967"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Sucralose",
+          "risk": "Moderate",
+          "impact": "Taxa suppression (Bifidobacterium)"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000630138791",
+      "name": "Sour & Fruity Candy",
+      "brands": "Innovative Candy Concepts",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "null",
+      "additives_tags": [
+        "en:e102",
+        "en:e133",
+        "en:e202",
+        "en:e211",
+        "en:e296",
+        "en:e330",
+        "en:e415",
+        "en:e422",
+        "en:e955",
+        "en:e967"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Xanthan Gum",
+          "risk": "Low",
+          "impact": "Microbial fiber fermentation"
+        },
+        {
+          "name": "Sucralose",
+          "risk": "Moderate",
+          "impact": "Taxa suppression (Bifidobacterium)"
+        }
+      ],
+      "gut_risk_level": "High"
+    },
+    {
+      "code": "0000651003214",
+      "name": "Romaine Hearts",
+      "brands": "Ocean Mist Farms",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Plant-based foods and beverages,Plant-based foods,Fruits and vegetables based foods,Vegetables based foods,Vegetables,Leaf vegetables,Lettuces,Romaine lettuce,Fresh vegetables",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000651041001",
+      "name": "Romaine",
+      "brands": "Ocean Mist Farms",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000651041025",
+      "name": "Green Leaf Lettuce",
+      "brands": "Ocean Mist Farms",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000651213019",
+      "name": "Fresh Spinach",
+      "brands": "Cean Mist Farms",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000651213026",
+      "name": "Cooking Spinach",
+      "brands": "Ocean Mist",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000651319018",
+      "name": "Quick Cook Sprout Halves",
+      "brands": "Ocean Mist Farms",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000651511016",
+      "name": "Celery",
+      "brands": "Ocean Mist",
+      "is_indian_origin": false,
+      "nova_group": 1,
+      "categories": "null",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000651813103",
+      "name": "Season & Steam Kalettes (Kale Sprouts)",
+      "brands": "Ocean Mist Farms",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000653007548",
+      "name": "Baguettine aux olives",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000672016408",
+      "name": "Muffin double chocolat",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Snacks, Snacks sucrés, Biscuits et gâteaux, Gâteaux, Muffins, Gâteaux au chocolat, Muffins au chocolat",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000682009841",
+      "name": "Pain de campagne bio nature",
+      "brands": "",
+      "is_indian_origin": false,
+      "nova_group": null,
+      "categories": "Pains de campagne",
+      "additives_tags": [],
+      "flagged_gut_additives": [],
+      "gut_risk_level": "Low"
+    },
+    {
+      "code": "0000698309041",
+      "name": "Feletti, Pralines Candy, Milk Chocolate",
+      "brands": "Better Ideas",
+      "is_indian_origin": false,
+      "nova_group": 4,
+      "categories": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies",
+      "additives_tags": [
+        "en:e322",
+        "en:e322i"
+      ],
+      "flagged_gut_additives": [
+        {
+          "name": "Soy/Sunflower Lecithin",
+          "risk": "Low",
+          "impact": "Generally tolerated"
+        }
+      ],
+      "gut_risk_level": "High"
+    }
+  ]
+}

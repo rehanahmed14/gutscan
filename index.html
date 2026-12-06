@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="GutScan: Mobile-first gut microbiome food additive scanner & Indian healthy swaps engine. Evidence-based nutritional intelligence platform.">
+    <meta name="theme-color" content="#0F172A">
+    <title>GutScan • Microbiome Food Additive Scanner & Indian Swaps</title>
+
+    <!-- Clean SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Ccircle cx='14' cy='14' r='12' stroke='%2310B981' stroke-width='2.5'/%3E%3Cpath d='M9 14C9 11.2 11.2 9 14 9C16.8 9 19 11.2 19 14C19 16.8 16.8 19 14 19' stroke='%2338BDF8' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='14' cy='14' r='2.5' fill='%2310B981'/%3E%3C/svg%3E">
+
+    <!-- OpenGraph & Social Metadata -->
+    <meta property="og:title" content="GutScan • Microbiome Food Additive Scanner">
+    <meta property="og:description" content="Evidence-based food additive scanner & Indian healthy swaps engine. Evaluates mucosal disruption using PubMed clinical evidence.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="GutScan • Microbiome Food Additive Scanner">
+    <meta name="twitter:description" content="Evidence-based food additive scanner & Indian healthy swaps engine.">
+
+    <!-- Typography: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- External Libraries via CDN -->
+    <!-- GSAP 3 for interactive drawer animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <!-- html5-qrcode: Multi-format barcode camera scanner -->
+    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+    <!-- Supabase JS Client v2: Real-time PostgreSQL database querying with local fallback -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class="theme-dark">
+
+    <!-- ===================================================================== -->
+    <!-- EXPERIENCE 1: MARKETING & SCIENTIFIC LANDING VIEW (#/) -->
+    <!-- ===================================================================== -->
+    <div id="landing-view" class="view-container active">
+
+        <!-- Top Navigation -->
+        <header class="site-header" role="banner">
+            <div class="header-inner container">
+                <a href="#/" class="brand-logo" aria-label="GutScan Home">
+                    <span class="logo-glyph" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                            <circle cx="14" cy="14" r="12" stroke="#10B981" stroke-width="2"/>
+                            <path d="M9 14C9 11.2386 11.2386 9 14 9C16.7614 9 19 11.2386 19 14C19 16.7614 16.7614 19 14 19" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="14" cy="14" r="2.5" fill="#10B981"/>
+                        </svg>
+                    </span>
+                    <span class="logo-text">Gut<strong>Scan</strong></span>
+                </a>
+
+                <nav class="landing-nav" aria-label="Main Navigation">
+                    <a href="#how-it-works" class="nav-link">How it works</a>
+                    <a href="#science" class="nav-link">Microbiome Science</a>
+                    <a href="#sample-scans" class="nav-link">Sample Items</a>
+                    <a href="#/app" class="btn btn-primary nav-cta">
+                        <span>Launch Scanner</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M3.33334 8H12.6667M12.6667 8L8.66668 4M12.6667 8L8.66668 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main-landing-content">
+            <!-- Hero Section -->
+            <section class="hero-section container" aria-labelledby="hero-heading">
+                <div class="hero-content">
+                    <div class="section-badge">Evidence-Based Nutritional Science</div>
+                    <h1 id="hero-heading" class="hero-title">
+                        What is grocery food doing to your gut microbiome?
+                    </h1>
+                    <p class="hero-subtitle">
+                        Scan any packaged food barcode. GutScan identifies emulsifiers, artificial sweeteners,
+                        and ultra-processed additives, cross-references peer-reviewed microbiota clinical trials,
+                        and suggests clean-label Indian alternatives.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#/app" class="btn btn-lg btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/>
+                                <line x1="7" y1="12" x2="17" y2="12"/>
+                            </svg>
+                            <span>Start Scanning Now</span>
+                        </a>
+                        <a href="#how-it-works" class="btn btn-lg btn-outline">
+                            <span>Explore Evidence Engine</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Functional Capabilities Overview -->
+                    <div class="hero-capabilities" role="list">
+                        <div class="capability-item" role="listitem">
+                            <span class="cap-check" aria-hidden="true">✓</span>
+                            <span><strong>28+ Additives:</strong> Curated with direct PubMed clinical citations</span>
+                        </div>
+                        <div class="capability-item" role="listitem">
+                            <span class="cap-check" aria-hidden="true">✓</span>
+                            <span><strong>Hedged Evidence Weights:</strong> Human RCTs (1.0), In Vivo (0.7), In Vitro (0.4)</span>
+                        </div>
+                        <div class="capability-item" role="listitem">
+                            <span class="cap-check" aria-hidden="true">✓</span>
+                            <span><strong>Indian Clean Swaps:</strong> Whole-food alternatives with computed score improvements</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pinned Phone Mockup Showcase Section (GSAP ScrollTrigger pinned sequence) -->
+            <section id="how-it-works" class="showcase-section" aria-label="Interactive App Demonstration">
+                <div class="container showcase-header">
+                    <h2 class="section-title">From Barcode to Biological Mechanism</h2>
+                    <p class="section-subtitle">
+                        A transparent 4-stage pipeline from grocery barcode to clinical evidence and healthier Indian swaps.
+                    </p>
+                </div>
+
+                <div class="showcase-pinned-stage">
+                    <!-- Left: Narrative text cards that scroll past -->
+                    <div class="showcase-narrative">
+                        <!-- Step 1 -->
+                        <article class="narrative-step step-1 is-active" data-step="1">
+                            <div class="step-badge">Step 1 • Scanning</div>
+                            <h3 class="step-title">Scan Any Packaged Barcode</h3>
+                            <p class="step-desc">
+                                Hardware-accelerated camera scanning supporting Indian EAN-13 (prefix 890),
+                                UPC-A, and international food formats. Automatic fallback to manual barcode
+                                entry or raw ingredient paste when cameras are restricted.
+                            </p>
+                            <ul class="step-points">
+                                <li>Rear environment-facing autofocus</li>
+                                <li>Instant Open Food Facts v2 payload resolution</li>
+                                <li>Local session caching prevents repeated API hits</li>
+                            </ul>
+                        </article>
+
+                        <!-- Step 2 -->
+                        <article class="narrative-step step-2" data-step="2">
+                            <div class="step-badge">Step 2 • Additive Detection</div>
+                            <h3 class="step-title">Detect Additives &amp; NOVA Class</h3>
+                            <p class="step-desc">
+                                Ultra-processed foods (NOVA 4) often conceal synthetic detergents and fillers
+                                behind proprietary names. GutScan maps standardized E-numbers and regex word-boundary
+                                aliases against our curated database.
+                            </p>
+                            <ul class="step-points">
+                                <li>Flags emulsifiers (Polysorbate 80, CMC, PGPR)</li>
+                                <li>Surfaces non-nutritive sweeteners (Sucralose, Saccharin)</li>
+                                <li>Identifies antimicrobial preservatives (Benzoates, Sorbates)</li>
+                            </ul>
+                        </article>
+
+                        <!-- Step 3 -->
+                        <article class="narrative-step step-3" data-step="3">
+                            <div class="step-badge">Step 3 • Evidence Scoring</div>
+                            <h3 class="step-title">Evidence-Weighted Gut Score</h3>
+                            <p class="step-desc">
+                                No pseudoscience or made-up health scores. Every additive deduction is rigorously
+                                multiplied by an evidence weight: Human Trials (1.0), Animal Models (0.7), and
+                                In Vitro Cultures (0.4), with fiber bonuses for whole grains.
+                            </p>
+                            <ul class="step-points">
+                                <li>Score range: 1 to 100 with color-banded classification</li>
+                                <li>Hedged scientific findings with direct PubMed links</li>
+                                <li>Zero reliance on contested markers like Firmicutes/Bacteroidetes ratio</li>
+                            </ul>
+                        </article>
+
+                        <!-- Step 4 -->
+                        <article class="narrative-step step-4" data-step="4">
+                            <div class="step-badge">Step 4 • Clean Swaps</div>
+                            <h3 class="step-title">Discover Clean Indian Alternatives</h3>
+                            <p class="step-desc">
+                                If a scanned product scores below 60, GutScan automatically queries Indian grocery
+                                inventories for products in the exact same food category with superior microbial profiles
+                                and computed score improvements (+Δ).
+                            </p>
+                            <ul class="step-points">
+                                <li>Curated FSSAI-compliant Indian whole foods &amp; clean labels</li>
+                                <li>Instant score delta comparison (+34 pts vs scanned)</li>
+                                <li>Millet, traditional fermented, and unrefined options</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <!-- Right: Pinned Phone Mockup with Dynamic Internal Screens -->
+                    <div class="showcase-mockup-wrapper">
+                        <div class="phone-mockup" aria-hidden="true">
+                            <div class="phone-speaker"></div>
+                            <div class="phone-camera-notch"></div>
+                            <div class="phone-screen-viewport">
+                                <!-- Screen 1: Camera Scanner -->
+                                <div class="mockup-screen screen-1 active">
+                                    <div class="mockup-camera-view">
+                                        <div class="mockup-reticle">
+                                            <div class="reticle-corner top-left"></div>
+                                            <div class="reticle-corner top-right"></div>
+                                            <div class="reticle-corner btm-left"></div>
+                                            <div class="reticle-corner btm-right"></div>
+                                            <div class="mockup-scan-line"></div>
+                                            <div class="mockup-barcode-sample">
+                                                <div class="barcode-bars"></div>
+                                                <span>8901058852787</span>
+                                            </div>
+                                        </div>
+                                        <div class="mockup-status-pill">Align Indian EAN-13 Barcode</div>
+                                    </div>
+                                </div>
+
+                                <!-- Screen 2: Additive & NOVA Parsing -->
+                                <div class="mockup-screen screen-2">
+                                    <div class="mockup-app-header">
+                                        <span class="mockup-badge nova-4">NOVA 4 • Ultra-processed</span>
+                                    </div>
+                                    <div class="mockup-product-mini">
+                                        <div class="mockup-img-ph">🍫</div>
+                                        <div>
+                                            <div class="mockup-p-title">Hazelnut Cocoa Spread</div>
+                                            <div class="mockup-p-brand">Commercial Brand</div>
+                                        </div>
+                                    </div>
+                                    <div class="mockup-detection-list">
+                                        <div class="detection-item alert">
+                                            <span class="d-code">E476</span>
+                                            <div class="d-text">
+                                                <strong>Polyglycerol Polyricinoleate</strong>
+                                                <span>Synthetic emulsifier</span>
+                                            </div>
+                                        </div>
+                                        <div class="detection-item alert">
+                                            <span class="d-code">E322</span>
+                                            <div class="d-text">
+                                                <strong>Soya Lecithin</strong>
+                                                <span>Phospholipid emulsifier</span>
+                                            </div>
+                                        </div>
+                                        <div class="detection-item warning">
+                                            <span class="d-code">NOVA 4</span>
+                                            <div class="d-text">
+                                                <strong>Industrial Formulation</strong>
+                                                <span>Palm oil &amp; refined sugars</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Screen 3: Score & Biological Impact -->
+                                <div class="mockup-screen screen-3">
+                                    <div class="mockup-score-box">
+                                        <div class="mockup-score-circle red">
+                                            <span class="score-val">32</span>
+                                            <span class="score-den">/100</span>
+                                        </div>
+                                        <span class="mockup-score-tag red">Likely Disruptive</span>
+                                        <p class="mockup-score-summary">Multiple synthetic emulsifiers with evidence of mucus barrier thinning.</p>
+                                    </div>
+                                    <div class="mockup-impact-preview">
+                                        <div class="impact-chip human">Human Evidence</div>
+                                        <div class="impact-chip animal">Animal Model</div>
+                                    </div>
+                                </div>
+
+                                <!-- Screen 4: Indian Swaps -->
+                                <div class="mockup-screen screen-4">
+                                    <div class="mockup-swap-header">
+                                        <span>Indian Market Alternatives</span>
+                                        <span class="swap-count">2 found</span>
+                                    </div>
+                                    <div class="mockup-swap-card">
+                                        <div class="swap-delta">+63 pts</div>
+                                        <div class="swap-name">100% Roasted Peanut Butter</div>
+                                        <div class="swap-brand">Clean Label India • NOVA 1</div>
+                                        <div class="swap-score">Score: 95/100</div>
+                                    </div>
+                                    <div class="mockup-swap-card">
+                                        <div class="swap-delta">+57 pts</div>
+                                        <div class="swap-name">Date &amp; Almond Butter</div>
+                                        <div class="swap-brand">The Whole Truth • NOVA 3</div>
+                                        <div class="swap-score">Score: 89/100</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Scientific Biology Deep Dive Section -->
+            <section id="science" class="science-section container" aria-labelledby="science-heading">
+                <div class="section-intro text-center">
+                    <span class="section-badge">Scientific Evidence</span>
+                    <h2 id="science-heading" class="section-title">The Science of the Gut Barrier</h2>
+                    <p class="section-subtitle">
+                        Understanding the molecular interactions between modern food additives, emulsifiers,
+                        and commensal intestinal microbiota.
+                    </p>
+                </div>
+
+                <div class="science-grid">
+                    <!-- Card 1 -->
+                    <div class="science-card">
+                        <div class="science-icon">🛡️</div>
+                        <h3 class="card-title">The Mucin-2 Barrier</h3>
+                        <p class="card-text">
+                            The colonic epithelium is blanketed by a dense, sterile inner mucus layer composed of
+                            polymerized MUC2 glycoproteins. Emulsifiers (such as Polysorbate 80 and CMC) act as
+                            chemical detergents, solubilizing lipid membranes and facilitating bacterial encroachment
+                            within 50 micrometers of mucosal cells.
+                        </p>
+                        <div class="card-meta">Mechanism: Mucus thinning &amp; barrier permeabilization</div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="science-card">
+                        <div class="science-icon">⚖️</div>
+                        <h3 class="card-title">Hedged Evidence Hierarchy</h3>
+                        <p class="card-text">
+                            Scientific honesty is central to GutScan. Preclinical murine models consume additives at
+                            relative doses exceeding typical human intake. We apply mathematical dampening:
+                            Human RCTs receive full weight (1.0), in vivo animal models receive (0.7), and
+                            in vitro fermenter studies receive (0.4).
+                        </p>
+                        <div class="card-meta">Formula: Penalty = Σ (Base_i × Evidence_Weight_i)</div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="science-card">
+                        <div class="science-icon">🍬</div>
+                        <h3 class="card-title">Non-Nutritive Sweeteners</h3>
+                        <p class="card-text">
+                            Zero-calorie sweeteners like Sucralose (E955) and Saccharin (E954) resist host gastric
+                            absorption. Reaching the colonic lumen intact, they alter microbial metabolic pathways,
+                            modulate short-chain fatty acid (SCFA) profiles, and induce personalized glucose intolerance
+                            as shown in human trials (Cell 2022).
+                        </p>
+                        <div class="card-meta">Mechanism: Metabolic dysbiosis &amp; SCFA reduction</div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="science-card">
+                        <div class="science-icon">🔬</div>
+                        <h3 class="card-title">Contested Metrics: F/B Ratio</h3>
+                        <p class="card-text">
+                            Commercial wellness tests frequently cite the "Firmicutes to Bacteroidetes ratio".
+                            Modern microbiome literature recognizes this phylum-level ratio as deeply flawed and
+                            unreproducible across healthy diverse cohorts. GutScan intentionally excludes F/B ratio
+                            from all scoring calculations.
+                        </p>
+                        <div class="card-meta">Principle: Exclusion of non-rigorous biomarkers</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sample Scans Section (Immediate 1-Click Verification) -->
+            <section id="sample-scans" class="samples-section container" aria-labelledby="samples-heading">
+                <div class="section-intro text-center">
+                    <span class="section-badge">Verified Test Samples</span>
+                    <h2 id="samples-heading" class="section-title">Instant Sample Products</h2>
+                    <p class="section-subtitle">
+                        Don't have a grocery barcode in front of you? Click any verified Indian or international
+                        product below to test the full pipeline immediately.
+                    </p>
+                </div>
+
+                <div class="samples-grid">
+                    <button type="button" class="sample-btn" data-barcode="3017620422003" data-name="Nutella Hazelnut Spread">
+                        <div class="sample-icon">🍫</div>
+                        <div class="sample-info">
+                            <span class="sample-title">Nutella Hazelnut Spread</span>
+                            <span class="sample-code">3017620422003 • Emulsifiers &amp; Palm Oil</span>
+                        </div>
+                        <span class="sample-action">Analyze &rarr;</span>
+                    </button>
+
+                    <button type="button" class="sample-btn" data-barcode="8901058852787" data-name="Maggi 2-Minute Noodles">
+                        <div class="sample-icon">🍜</div>
+                        <div class="sample-info">
+                            <span class="sample-title">Maggi Masala Noodles</span>
+                            <span class="sample-code">8901058852787 • Refined Flour &amp; Thickeners</span>
+                        </div>
+                        <span class="sample-action">Analyze &rarr;</span>
+                    </button>
+
+                    <button type="button" class="sample-btn" data-barcode="5449000000996" data-name="Diet Coke / Zero Soda">
+                        <div class="sample-icon">🥤</div>
+                        <div class="sample-info">
+                            <span class="sample-title">Diet Cola Beverage</span>
+                            <span class="sample-code">5449000000996 • Aspartame &amp; Benzoates</span>
+                        </div>
+                        <span class="sample-action">Analyze &rarr;</span>
+                    </button>
+
+                    <button type="button" class="sample-btn" data-barcode="8906074780512" data-name="Rolled Oats (Clean Control)">
+                        <div class="sample-icon">🌾</div>
+                        <div class="sample-info">
+                            <span class="sample-title">100% Rolled Whole Oats</span>
+                            <span class="sample-code">8906074780512 • Prebiotic Beta-Glucans</span>
+                        </div>
+                        <span class="sample-action">Analyze &rarr;</span>
+                    </button>
+
+                    <button type="button" class="sample-btn" data-barcode="yogurt" data-name="Epigamia Greek Yogurt">
+                        <div class="sample-icon">🥣</div>
+                        <div class="sample-info">
+                            <span class="sample-title">Epigamia Greek Yogurt</span>
+                            <span class="sample-code">8908006093012 • Live Probiotics &amp; Cultures</span>
+                        </div>
+                        <span class="sample-action">Analyze &rarr;</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Landing Footer -->
+        <footer class="site-footer">
+            <div class="container footer-content">
+                <div class="footer-disclaimer">
+                    <p>
+                        <strong>Health &amp; Scientific Disclaimer:</strong> GutScan provides evidence-based analysis synthesized from peer-reviewed scientific literature and public food composition databases. It is intended for informational and educational purposes and does not constitute medical advice or clinical diagnosis. Evidence regarding dietary food additives and the human gut microbiome is an active, evolving scientific field. Consult healthcare professionals for specific clinical dietary needs.
+                    </p>
+                </div>
+                <div class="footer-bottom">
+                    <span>© 2026 GutScan • Evidence-Based Food Additive &amp; Gut Microbiome Intelligence</span>
+                    <a href="#/app" class="footer-link">Open Scanner App &rarr;</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- ===================================================================== -->
+    <!-- EXPERIENCE 2: MOBILE-FIRST SCANNER WEB APP (#/app) -->
+    <!-- ===================================================================== -->
+    <div id="app-view" class="view-container">
+
+        <!-- App Top Bar -->
+        <header class="app-topbar">
+            <div class="app-topbar-inner">
+                <a href="#/" class="app-brand" aria-label="Back to GutScan Landing">
+                    <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+                        <circle cx="14" cy="14" r="12" stroke="#A855F7" stroke-width="2" stroke-dasharray="3 3"/>
+                        <circle cx="14" cy="14" r="5" fill="#E879F9"/>
+                    </svg>
+                    <span>Gut<strong>Scan</strong></span>
+                </a>
+
+                <!-- Desktop App Navigation Links (Hidden on mobile <768px in favor of bottom tab bar) -->
+                <nav class="desktop-tab-nav" aria-label="Desktop App Tabs">
+                    <button type="button" class="app-nav-tab is-active" data-target="tab-scan">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/>
+                            <line x1="7" y1="12" x2="17" y2="12"/>
+                        </svg>
+                        <span>Scanner</span>
+                    </button>
+                    <button type="button" class="app-nav-tab" data-target="tab-history">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                        <span>Scan History</span>
+                    </button>
+                    <button type="button" class="app-nav-tab" data-target="tab-profile">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                        <span>Profile &amp; Science</span>
+                    </button>
+                    <a href="#how-it-works" class="app-nav-tab nav-anchor-link" style="text-decoration: none;">
+                        <span>How it Works</span>
+                    </a>
+                    <a href="#science" class="app-nav-tab nav-anchor-link" style="text-decoration: none;">
+                        <span>Microbiome Science</span>
+                    </a>
+                </nav>
+
+                <div class="topbar-status" id="backend-status-pill" title="Database status">
+                    <span class="status-indicator-dot online"></span>
+                    <span class="status-text">Database Active</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- App Viewport Sub-Views -->
+        <div class="app-viewport">
+
+            <!-- TAB 1: SCANNER VIEW -->
+            <section id="tab-scan" class="app-tab-panel is-active" aria-label="Barcode Scanner View">
+                <div class="scanner-wrapper">
+                    <!-- Live Camera Viewport -->
+                    <div id="camera-container" class="camera-container">
+                        <!-- Camera Control Toolbar -->
+                        <div class="camera-toolbar" id="camera-toolbar" role="toolbar" aria-label="Camera Controls">
+                            <button type="button" id="btn-toggle-camera" class="cam-tool-btn cam-tool-btn-active" aria-label="Toggle camera on or off" title="Turn Camera Off or On">
+                                <span class="cam-dot cam-dot-on" aria-hidden="true"></span>
+                                <span class="cam-btn-text" id="cam-toggle-label">Camera: ON</span>
+                            </button>
+                            <button type="button" id="btn-flip-camera" class="cam-tool-btn" aria-label="Toggle normal or mirrored view" title="Toggle Normal / Mirrored View (Default is Normal, moves left when you move left)">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 16V4M7 4L3 8M7 4L11 8M17 8V20M17 20L21 16M17 20L13 16"/>
+                                </svg>
+                                <span id="cam-flip-label">Normal View</span>
+                            </button>
+                            <button type="button" id="btn-switch-camera" class="cam-tool-btn" aria-label="Switch camera device" title="Switch between front and back cameras">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                                    <circle cx="12" cy="13" r="4"/>
+                                </svg>
+                                <span>Switch Cam</span>
+                            </button>
+                            <button type="button" id="btn-snap-barcode" class="cam-tool-btn" aria-label="Snap high-res frame to scan" title="Capture crisp still frame to decode instantly">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                                <span>Snap Scan</span>
+                            </button>
+                        </div>
+
+                        <!-- On-Camera Live Status HUD Badge -->
+                        <div id="camera-hud-badge" class="camera-hud-badge" hidden aria-live="polite">
+                            <span class="hud-icon">⚡</span>
+                            <span id="camera-hud-text">Scanning for barcodes...</span>
+                        </div>
+
+                        <!-- Paused Camera Overlay -->
+                        <div id="camera-paused-overlay" class="camera-paused-overlay" hidden>
+                            <div class="paused-content">
+                                <div class="paused-icon" aria-hidden="true">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="1" y1="1" x2="23" y2="23"></line>
+                                        <path d="M21 21H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3m3-3h6l2 3h4a2 2 0 0 1 2 2v9.34"></path>
+                                        <circle cx="12" cy="13" r="4"></circle>
+                                    </svg>
+                                </div>
+                                <h3>Camera is Turned OFF</h3>
+                                <p>Tap below to turn the live camera back ON for scanning barcodes or ingredient labels.</p>
+                                <button type="button" id="btn-resume-camera" class="btn btn-primary btn-sm">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                                        <circle cx="12" cy="13" r="4"/>
+                                    </svg>
+                                    Turn Camera ON
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- html5-qrcode attaches video stream inside this div -->
+                        <div id="qr-reader" class="qr-reader-target"></div>
+
+                        <!-- Scan Frame Overlay (Over the camera feed) -->
+                        <div class="scan-overlay-reticle" aria-hidden="true">
+                            <div class="reticle-guide">
+                                <div class="reticle-corner top-left"></div>
+                                <div class="reticle-corner top-right"></div>
+                                <div class="reticle-corner btm-left"></div>
+                                <div class="reticle-corner btm-right"></div>
+                                <div class="reticle-laser"></div>
+                            </div>
+                            <div class="scan-instructions">
+                                <span>Align grocery barcode inside frame</span>
+                                <small>EAN-13 (890 India), UPC-A, EAN-8</small>
+                            </div>
+                        </div>
+
+                        <!-- Camera Permission or No-Camera Fallback Banner -->
+                        <div id="camera-error-banner" class="camera-fallback-banner" hidden>
+                            <div class="fallback-icon">📷</div>
+                            <h3>Camera Feed Unavailable</h3>
+                            <p id="camera-error-msg">
+                                Camera access was not granted or HTTPS is required. You can test immediately using the manual barcode entry below.
+                            </p>
+                            <button type="button" id="btn-request-camera" class="btn btn-sm btn-outline">
+                                Retry Camera Access
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- OCR Fallback Component Block (OCR.space Engine) -->
+                    <div class="ocr-fallback-container" id="ocr-fallback-region">
+                        <div class="ocr-scan-hint" id="ocr-scan-hint" aria-hidden="true">
+                            <span>📸 Barcode unreadable? Frame the ingredient list directly</span>
+                        </div>
+
+                        <button 
+                            type="button" 
+                            id="ocr-fallback-btn" 
+                            class="ocr-btn"
+                            aria-describedby="ocr-status"
+                        >
+                            <span class="ocr-btn-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                            </span>
+                            <span class="ocr-btn-text">Barcode Not Working? Read Ingredients</span>
+                            <span class="ocr-spinner" aria-hidden="true"></span>
+                        </button>
+
+                        <div 
+                            id="ocr-status" 
+                            class="ocr-status-message" 
+                            role="status" 
+                            aria-live="polite"
+                        ></div>
+
+                        <p class="ocr-privacy-notice">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            <span>The photo is sent securely to the OCR engine to read ingredients and is not stored by this app.</span>
+                        </p>
+
+                        <canvas id="ocr-canvas" hidden></canvas>
+                    </div>
+
+                    <!-- Scanner Controls & Manual Input Drawer Bar -->
+                    <div class="scanner-dock">
+                        <form id="manual-barcode-form" class="barcode-input-form" novalidate>
+                            <div class="input-with-button">
+                                <input
+                                    type="text"
+                                    id="manual-barcode-input"
+                                    name="barcode"
+                                    placeholder="Enter barcode or search (e.g. Coke, Yogurt, Maggi, Lays...)"
+                                    aria-label="Barcode or product name"
+                                    autocomplete="off"
+                                >
+                                <button type="submit" id="btn-submit-barcode" class="btn btn-primary btn-submit">
+                                    <span>Analyze</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Quick Test Barcodes Row -->
+                        <div class="dock-quick-pills">
+                            <span class="pills-label">Quick Test:</span>
+                            <button type="button" class="quick-pill-btn" data-code="coke">🥤 Coca-Cola</button>
+                            <button type="button" class="quick-pill-btn" data-code="yogurt">🥣 Greek Yogurt</button>
+                            <button type="button" class="quick-pill-btn" data-code="8901058852787">🍜 Maggi</button>
+                            <button type="button" class="quick-pill-btn" data-code="3017620422003">🍫 Nutella</button>
+                            <button type="button" class="quick-pill-btn" data-code="8906074780512">🌾 Rolled Oats</button>
+                            <button type="button" class="quick-pill-btn" data-code="8906095290093">🥣 Adukale Poha</button>
+                            <label for="barcode-file-input" class="quick-pill-btn upload-pill" title="Upload an image/photo of a barcode">
+                                📷 Upload Image
+                            </label>
+                            <input type="file" id="barcode-file-input" accept="image/*" style="display: none;">
+                            <button type="button" id="btn-open-paste-modal" class="quick-pill-btn paste-pill">
+                                📋 Paste Ingredients
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: SCAN HISTORY VIEW -->
+            <section id="tab-history" class="app-tab-panel" aria-label="Scan History View" hidden>
+                <div class="container history-container">
+                    <div class="tab-header-flex">
+                        <div>
+                            <h2 class="tab-title">Scan History</h2>
+                            <p class="tab-subtitle">Locally stored history of your last 50 scans.</p>
+                        </div>
+                        <button type="button" id="btn-clear-history" class="btn btn-sm btn-danger" aria-label="Clear all scan history">
+                            Clear History
+                        </button>
+                    </div>
+
+                    <!-- Search Filter for History -->
+                    <div class="history-search-bar">
+                        <input type="search" id="history-search-input" placeholder="Search saved products..." aria-label="Search scan history">
+                    </div>
+
+                    <!-- History List Container -->
+                    <div id="history-list" class="history-list-grid" role="list">
+                        <!-- Populated by JavaScript -->
+                    </div>
+
+                    <!-- Empty History State -->
+                    <div id="history-empty-state" class="empty-state-card" hidden>
+                        <div class="empty-icon">🧬</div>
+                        <h3>No Scans Yet</h3>
+                        <p>Scan your first packaged food barcode or choose a quick test product above to view your gut microbiome analysis.</p>
+                        <button type="button" class="btn btn-primary" onclick="window.GutScanRouter.switchTab('tab-scan')">
+                            Start Scanning
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 3: PROFILE & METHODOLOGY VIEW -->
+            <section id="tab-profile" class="app-tab-panel" aria-label="Profile and Methodology View" hidden>
+                <div class="container profile-container">
+                    <h2 class="tab-title">Profile &amp; Scoring Methodology</h2>
+                    <p class="tab-subtitle">Configure personalized analysis filters and inspect the biological scoring formula.</p>
+
+                    <!-- Preferences Card -->
+                    <div class="settings-card">
+                        <h3 class="card-section-title">Personalized Dietary Flags</h3>
+                        <div class="toggle-group">
+                            <label class="toggle-item">
+                                <span class="toggle-label-group">
+                                    <span class="toggle-title">Strict Emulsifier Alert</span>
+                                    <span class="toggle-desc">Extra warning on synthetic surfactants (P80, CMC, PGPR)</span>
+                                </span>
+                                <input type="checkbox" id="pref-flag-emulsifiers" checked class="switch-checkbox">
+                                <span class="switch-ui" aria-hidden="true"></span>
+                            </label>
+
+                            <label class="toggle-item">
+                                <span class="toggle-label-group">
+                                    <span class="toggle-title">Strict Sweetener Alert</span>
+                                    <span class="toggle-desc">Highlight non-nutritive sweeteners (Sucralose, Aspartame, Ace-K)</span>
+                                </span>
+                                <input type="checkbox" id="pref-flag-sweeteners" checked class="switch-checkbox">
+                                <span class="switch-ui" aria-hidden="true"></span>
+                            </label>
+
+                            <label class="toggle-item">
+                                <span class="toggle-label-group">
+                                    <span class="toggle-title">Vegetarian Only Swaps</span>
+                                    <span class="toggle-desc">Filter alternative suggestions to strictly vegetarian (Green Dot)</span>
+                                </span>
+                                <input type="checkbox" id="pref-veg-only" checked class="switch-checkbox">
+                                <span class="switch-ui" aria-hidden="true"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Scoring Formula & Methodology Card -->
+                    <div class="settings-card">
+                        <h3 class="card-section-title">Scoring Formula Documentation</h3>
+                        <p class="formula-intro">
+                            Every food product starts with a clean baseline score of 100 points. Penalties are deducted
+                            for additive toxicity and ultra-processing level, while whole-grain prebiotic fibers award bonuses:
+                        </p>
+
+                        <div class="code-math-box" tabindex="0">
+                            <code>Score = 100 - &Sigma;(AdditivePenalty<sub>i</sub> &times; EvidenceWeight<sub>i</sub>) - NovaPenalty + FiberBonus</code>
+                        </div>
+
+                        <div class="methodology-breakdown">
+                            <div class="method-col">
+                                <h4>Evidence Weights</h4>
+                                <ul>
+                                    <li><strong>Human Trials:</strong> 1.0 (Direct clinical relevance)</li>
+                                    <li><strong>Animal Models:</strong> 0.7 (Rodent mucosal studies)</li>
+                                    <li><strong>In Vitro / Lab:</strong> 0.4 (Cell &amp; bioreactor screens)</li>
+                                </ul>
+                            </div>
+                            <div class="method-col">
+                                <h4>NOVA Penalties</h4>
+                                <ul>
+                                    <li><strong>NOVA 4 (Ultra-processed):</strong> -10 pts</li>
+                                    <li><strong>NOVA 3 (Processed):</strong> -3 pts</li>
+                                    <li><strong>NOVA 1 &amp; 2:</strong> 0 pts</li>
+                                </ul>
+                            </div>
+                            <div class="method-col">
+                                <h4>Score Classifications</h4>
+                                <ul>
+                                    <li><span class="color-dot green"></span> <strong>70 - 100:</strong> Gut-friendly</li>
+                                    <li><span class="color-dot amber"></span> <strong>40 - 69:</strong> Mixed</li>
+                                    <li><span class="color-dot red"></span> <strong>1 - 39:</strong> Likely Disruptive</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="firmicutes-note">
+                            <strong>Note on Firmicutes-to-Bacteroidetes (F/B) Ratio:</strong>
+                            GutScan adheres to modern microbial ecology standards by deliberately excluding the F/B ratio
+                            from the numerical score. While early literature proposed F/B ratio as an obesity biomarker,
+                            large-scale cohort meta-analyses have shown high inter-individual variation, making it scientifically
+                            unsuitable as a consumer metric.
+                        </div>
+                    </div>
+
+                    <!-- Platform Details & Scientific Disclaimer -->
+                    <div class="settings-card">
+                        <h3 class="card-section-title">Platform Intelligence &amp; Sources</h3>
+                        <p>
+                            <strong>Platform:</strong> GutScan Evidence-Based Food Intelligence Engine<br>
+                            <strong>Database:</strong> PostgreSQL / Supabase with real-time offline fallback<br>
+                            <strong>Data Sources:</strong> Open Food Facts Global &amp; Curated PubMed Clinical Literature
+                        </p>
+                        <p class="disclaimer-text">
+                            <strong>Health Disclaimer:</strong> GutScan provides computational nutritional analysis based on published microbiota research. It is intended for informational and educational use and does not provide clinical medical diagnoses or personal dietary prescriptions.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Fixed Mobile Bottom Tab Bar (<768px) with Safe-Area Inset -->
+        <nav class="bottom-tab-bar" aria-label="Mobile Navigation Bar">
+            <button type="button" class="tab-bar-item is-active" data-target="tab-scan" aria-label="Scanner Tab">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/>
+                    <line x1="7" y1="12" x2="17" y2="12"/>
+                </svg>
+                <span>Scan</span>
+            </button>
+            <button type="button" class="tab-bar-item" data-target="tab-history" aria-label="History Tab">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <span>History</span>
+                <span id="history-badge" class="nav-count-badge" hidden>0</span>
+            </button>
+            <button type="button" class="tab-bar-item" data-target="tab-profile" aria-label="Profile Tab">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                </svg>
+                <span>Profile</span>
+            </button>
+        </nav>
+    </div>
+
+
+    <!-- ===================================================================== -->
+    <!-- SLIDING HALF-SHEET RESULTS DRAWER (GSAP Powered) -->
+    <!-- ===================================================================== -->
+    <div id="results-drawer" class="drawer-modal" role="dialog" aria-modal="true" aria-labelledby="drawer-product-title" hidden>
+        <!-- Semi-transparent backdrop -->
+        <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+        <!-- Sliding Half-Sheet Panel -->
+        <div id="drawer-sheet" class="drawer-sheet" tabindex="-1">
+            <!-- Draggable handle bar -->
+            <div class="drawer-handle-zone" id="drawer-handle-zone" aria-label="Drag to expand or dismiss sheet">
+                <div class="drag-handle-pill"></div>
+            </div>
+
+            <!-- Close Button -->
+            <button type="button" id="drawer-close-btn" class="drawer-close-btn" aria-label="Close analysis sheet">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+
+            <!-- Scrollable Content Container -->
+            <div class="drawer-scroll-body" id="drawer-scroll-body">
+
+                <!-- State 1: Loading Skeleton -->
+                <div id="drawer-skeleton" class="drawer-skeleton-view" hidden>
+                    <div class="skeleton-header">
+                        <div class="skeleton-box skeleton-thumb"></div>
+                        <div class="skeleton-lines">
+                            <div class="skeleton-box skeleton-title"></div>
+                            <div class="skeleton-box skeleton-sub"></div>
+                        </div>
+                    </div>
+                    <div class="skeleton-box skeleton-ring-placeholder"></div>
+                    <div class="skeleton-box skeleton-card"></div>
+                </div>
+
+                <!-- State 2: Main Analysis Content (Rendered when product resolved) -->
+                <div id="drawer-main-content">
+                    <!-- Product Header -->
+                    <div class="product-summary-header">
+                        <div class="product-thumb-wrapper">
+                            <img id="drawer-product-img" src="" alt="Product packaging front" loading="lazy">
+                            <div id="drawer-product-img-ph" class="product-thumb-placeholder">📦</div>
+                        </div>
+                        <div class="product-meta">
+                            <div class="tags-row">
+                                <span id="drawer-nova-badge" class="badge-tag nova-tag">Classification unavailable</span>
+                                <span id="drawer-category-badge" class="badge-tag category-tag">Category</span>
+                                <span id="drawer-confidence-badge" class="badge-tag confidence-tag">Confidence: --</span>
+                                <span id="drawer-barcode-badge" class="badge-tag code-tag">890...</span>
+                            </div>
+                            <h2 id="drawer-product-title" class="product-name">Product Name</h2>
+                            <p id="drawer-product-brand" class="product-brand">Brand Name</p>
+                        </div>
+                    </div>
+
+                    <!-- Animated Score Ring Card -->
+                    <div class="score-card" id="score-card">
+                        <div class="score-visual-col">
+                            <div class="svg-score-container">
+                                <svg class="score-ring-svg" width="120" height="120" viewBox="0 0 120 120" aria-hidden="true">
+                                    <circle class="score-ring-bg" cx="60" cy="60" r="50"/>
+                                    <circle id="score-ring-meter" class="score-ring-meter" cx="60" cy="60" r="50"/>
+                                </svg>
+                                <div class="score-number-overlay">
+                                    <span id="score-number-val" class="score-digit">--</span>
+                                    <span class="score-den">/100</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="score-info-col">
+                            <div id="score-band-pill" class="band-pill amber">Analyzing...</div>
+                            <h3 id="score-summary-title" class="score-verdict">Estimated GutScan Profile</h3>
+                            <p id="score-summary-desc" class="score-desc">
+                                Evaluating ingredient composition, nutritional density, processing level, and additive evidence.
+                            </p>
+                            <p id="score-disclaimer-note" class="score-disclaimer-note">
+                                Estimated GutScan nutritional and ingredient profile — not a clinically validated gut-health measurement.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Collapsible: Why this score? Breakdown -->
+                    <details class="breakdown-collapsible" id="score-breakdown-details">
+                        <summary class="breakdown-summary">
+                            <span>Why this score? (Formula Breakdown)</span>
+                            <span class="chevron" aria-hidden="true">&dtrif;</span>
+                        </summary>
+                        <div id="score-formula-box" class="formula-box"></div>
+                        <div class="breakdown-content" id="drawer-breakdown-list">
+                            <!-- Populated dynamically: Category baseline, nutrient adjustments, processing, additives -->
+                        </div>
+                    </details>
+
+                    <!-- Flagged Additives & Evidence Warnings -->
+                    <div class="additives-section">
+                        <div class="section-title-row">
+                            <h3 class="section-heading">Microbiome Impact &amp; Additives</h3>
+                            <span id="additives-count-badge" class="count-badge">0 detected</span>
+                        </div>
+                        <div id="drawer-additives-list" class="additives-list-container">
+                            <!-- Populated with additive cards containing evidence badges & PubMed links -->
+                        </div>
+                    </div>
+
+                    <!-- Universal Ingredient Breakdown -->
+                    <div class="analysis-card-section" id="drawer-ingredients-section">
+                        <div class="section-title-row">
+                            <h3 class="section-heading">Ingredient Breakdown</h3>
+                            <span id="ingredients-status-badge" class="count-badge">--</span>
+                        </div>
+                        <div id="drawer-ingredients-breakdown" class="analysis-detail-box"></div>
+                    </div>
+
+                    <!-- Nutritional Analysis (Per 100g/100ml vs Serving) -->
+                    <div class="analysis-card-section" id="drawer-nutrition-section">
+                        <div class="section-title-row">
+                            <h3 class="section-heading">Nutritional Analysis</h3>
+                            <span id="nutrition-unit-badge" class="count-badge">per 100g</span>
+                        </div>
+                        <div id="drawer-nutrition-grid" class="nutrition-grid-box"></div>
+                    </div>
+
+                    <!-- Evidence-Based Gut Microbiome Observations -->
+                    <div class="analysis-card-section" id="drawer-evidence-section">
+                        <div class="section-title-row">
+                            <h3 class="section-heading">Evidence-Based Gut Observations</h3>
+                        </div>
+                        <div id="drawer-evidence-list" class="evidence-observations-box"></div>
+                    </div>
+
+                    <!-- Clean-Label Indian Swaps Section (Triggered when score < 60) -->
+                    <div id="drawer-swaps-section" class="swaps-section" hidden>
+                        <div class="swaps-header">
+                            <div>
+                                <h3 class="section-heading">Better Indian Alternatives</h3>
+                                <p class="swaps-subheading">Prebiotic-dense &amp; clean-label swaps available in Indian stores.</p>
+                            </div>
+                            <span class="swaps-icon">🇮🇳</span>
+                        </div>
+                        <div id="drawer-swaps-list" class="swaps-list-container">
+                            <!-- Populated with alternative products & delta scores (+34 vs scanned) -->
+                        </div>
+                    </div>
+
+                    <!-- Missing Ingredients / Insufficient Data Notification -->
+                    <div id="drawer-insufficient-data" class="insufficient-data-card" hidden>
+                        <div class="info-icon">⚠️</div>
+                        <div class="info-text">
+                            <h4>Not Enough Ingredient Data</h4>
+                            <p>
+                                Open Food Facts has a record for this barcode, but the ingredient list is incomplete.
+                                Rather than showing a misleading high score, you can paste the ingredients manually below.
+                            </p>
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px;">
+                                <button type="button" class="btn btn-sm btn-outline open-paste-from-drawer">
+                                    Paste Ingredients Manually
+                                </button>
+                                <button type="button" id="btn-ocr-from-drawer-insufficient" class="btn btn-sm btn-primary">
+                                    📸 Scan Label with Camera
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- State 3: Product Not Found View -->
+                <div id="drawer-not-found" class="not-found-view" hidden>
+                    <div class="not-found-icon">🔍</div>
+                    <h3 id="not-found-barcode-title">Product Not Found in Database</h3>
+                    <p id="not-found-desc">
+                        We couldn't locate this specific item in the live barcode database. You can instantly test one of these popular verified products, or paste the ingredient text directly below:
+                    </p>
+                    <div class="not-found-presets">
+                        <button type="button" class="preset-pill-btn" data-query="coke">🥤 Coca-Cola</button>
+                        <button type="button" class="preset-pill-btn" data-query="yogurt">🥣 Greek Yogurt</button>
+                        <button type="button" class="preset-pill-btn" data-query="8901058852787">🍜 Maggi Noodles</button>
+                        <button type="button" class="preset-pill-btn" data-query="3017620422003">🍫 Nutella</button>
+                        <button type="button" class="preset-pill-btn" data-query="8906095290093">🥣 Adukale Poha Mix</button>
+                        <button type="button" class="preset-pill-btn" data-query="8906074780512">🌾 Rolled Oats</button>
+                    </div>
+                    <button type="button" class="btn btn-primary open-paste-from-drawer" style="margin-top: 10px;">
+                        Paste Ingredients Text &rarr;
+                    </button>
+                    <button type="button" id="btn-ocr-from-drawer" class="btn btn-outline" style="margin-top: 8px; width: auto; max-width: 320px; border-radius: 9999px;">
+                        📸 Read Packaging with Camera OCR
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ===================================================================== -->
+    <!-- MANUAL INGREDIENT PASTE MODAL (For missing products / unlisted items) -->
+    <!-- ===================================================================== -->
+    <div id="paste-modal" class="custom-modal" role="dialog" aria-modal="true" aria-labelledby="paste-modal-title" hidden>
+        <div class="modal-backdrop" id="paste-modal-backdrop"></div>
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="paste-modal-title">Analyze Custom Ingredient List</h3>
+                <button type="button" id="paste-modal-close" class="modal-close-btn" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p class="modal-instructions">
+                    Paste the ingredients text from any Indian packaged snack, beverage, or sauce.
+                    GutScan will scan for E-numbers (e.g. E433, E466, INS 471), artificial sweeteners, and preservatives.
+                </p>
+                <form id="paste-ingredients-form">
+                    <label for="paste-product-name" class="input-label">Product Name (Optional):</label>
+                    <input type="text" id="paste-product-name" placeholder="e.g. Traditional Mango Pickle" class="modal-input">
+
+                    <label for="paste-ingredients-textarea" class="input-label">Ingredients Text:</label>
+                    <textarea
+                        id="paste-ingredients-textarea"
+                        rows="6"
+                        placeholder="Paste ingredients here, e.g.: Wheat flour, sugar, palm oil, cocoa solids, emulsifier (INS 322, INS 476), artificial sweetener (sucralose), preservative (211)..."
+                        class="modal-textarea"
+                        required
+                    ></textarea>
+
+                    <div class="modal-actions">
+                        <button type="button" id="btn-cancel-paste" class="btn btn-outline">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Run Biological Analysis</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Entry Point -->
+    <script src="app.js" defer></script>
+</body>
+</html>
